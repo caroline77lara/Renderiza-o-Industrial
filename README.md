@@ -20,3 +20,10 @@ A skill atua como renderização e pós-produção, não como projetista. Geomet
 ## Privacidade e limites
 
 Esta edição pública não contém imagens de empreendimentos de clientes nem detalhes específicos de seus projetos. Use referências autorizadas em ambiente privado. A skill não é um motor de renderização e não garante preservação pixel a pixel em ferramentas generativas. Valide o resultado antes de apresentar ao cliente.
+
+## Organização adicional
+
+- [Configuração no ChatGPT](CONFIGURACAO-CHATGPT.md)
+- [Prompts por categoria](prompts/)
+- [Pastas de referências por categoria](references/)
+- [Protocolo de teste de fachada](tests/TESTE-01.md)
